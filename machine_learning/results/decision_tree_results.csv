@@ -1,0 +1,2 @@
+Model,Best Parameters,CV Accuracy Mean,CV Accuracy Std,CV F1 Mean,CV F1 Std,Test Accuracy,Test Precision,Test Recall,Test F1,ROC-AUC,TN,FP,FN,TP
+Decision Tree,"{'classifier__criterion': 'entropy', 'classifier__max_depth': 10, 'classifier__min_samples_leaf': 5, 'classifier__min_samples_split': 2}",0.816534994006983,0.010589710543612723,0.7027600292990206,0.026382883684237975,0.8177710843373494,0.7479892761394102,0.6533957845433255,0.6975,0.8149103130271595,807,94,148,279
