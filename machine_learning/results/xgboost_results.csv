@@ -1,0 +1,2 @@
+Model,CV Accuracy,CV Accuracy Std,CV F1,CV F1 Std,Test Accuracy,Precision,Recall,F1 Score,ROC AUC,Best Parameters
+XGBoost,0.8588503830319454,0.004955468843515983,0.7583994087748952,0.009016362905729635,0.8501506024096386,0.8149171270718232,0.6908665105386417,0.7477820025348543,0.9008439750784323,"{'classifier__colsample_bytree': 1.0, 'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 100, 'classifier__subsample': 0.8}"
