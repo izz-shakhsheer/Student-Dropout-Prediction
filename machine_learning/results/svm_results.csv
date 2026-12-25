@@ -1,0 +1,2 @@
+Model,Best Parameters,CV Accuracy Mean,CV Accuracy Std,CV F1 Mean,CV F1 Std,Test Accuracy,Test Precision,Test Recall,Test F1,ROC-AUC,TN,FP,FN,TP
+SVM,"{'classifier__C': 0.1, 'classifier__gamma': 'scale', 'classifier__kernel': 'linear'}",0.8585257178591901,0.00433052455078483,0.7501683111962565,0.010191029547549062,0.8561746987951807,0.8734177215189873,0.6463700234192038,0.7429340511440108,0.909327913039636,861,40,151,276
