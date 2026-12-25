@@ -12,7 +12,11 @@ st.set_page_config(
     page_icon="🎓",
     layout="wide"
 )
+import sys
 
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 # Project Directory
 project_root = Path(__file__).resolve().parent
 
